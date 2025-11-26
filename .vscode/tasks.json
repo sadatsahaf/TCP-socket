@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build C++ Project",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-o",
+                "program.exe",
+                "*.cpp",
+                "-lws2_32"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/networking/SOCKETS"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}
